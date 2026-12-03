@@ -1,6 +1,6 @@
-#Biztonsági irányelvek
+# Biztonsági irányelvek
 
-##Sebezhetőség bejelentése
+## Sebezhetőség bejelentése
 
 Nagyon nagyra értékeljük a projekt biztonságát. Minden felhasználót arra bátorítunk, hogy jelentse nekünk az általa felfedezett sebezhetőségeket.
 Ha biztonsági rést talál a RustDesk projektben, kérjük, felelősségteljesen jelentse azt az info@rustdesk.com e-mail-címre küldött üzenetben.
